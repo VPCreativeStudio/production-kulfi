@@ -1,0 +1,19 @@
+[
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "icecream" },
+  { "menu": "Pan Kulfi", "menuimage": "PanKulfi.png","category": "icecream" },
+  { "menu": "Spl. Kulfi Stick", "menuimage": "SplKulfiStick.png","category": "icecream" },
+  { "menu": "Kulfi Slice", "menuimage": "KulfiSlice.png","category": "icecream" },
+  { "menu": "Kulfi Shakes", "menuimage": "KulfiShakes.png","category": "icecream" },
+  { "menu": "Falooda", "menuimage": "falooda.png","category": "icecream" },
+  { "menu": "Mastani", "menuimage": "Mastani.png","category": "icecream" },
+  { "menu": "Ice Cream", "menuimage": "IceCream.png","category": "icecream" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "coffee" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "coffee" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "coffee" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "snack" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "snack" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "snack" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "nonveg" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "nonveg" },
+  { "menu": "Kulfi Stick", "menuimage": "KulfiStick.png","category": "nonveg" }
+]
